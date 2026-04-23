@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Editor / OS junk
+*.swp
+*~
+Thumbs.db
+
+# Node (in case shot-scraper / scripts pull anything in)
+node_modules/
